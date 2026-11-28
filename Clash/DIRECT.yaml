@@ -14,3 +14,4 @@ payload:
   - DOMAIN,client.sms.miui.com
   - DOMAIN,i.mi.com
   - DOMAIN,account.xiaomi.com
+  - DOMAIN,api.open.ai.xiaomi.com
